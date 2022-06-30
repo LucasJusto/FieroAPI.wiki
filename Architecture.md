@@ -5,9 +5,9 @@ The user's device (through the iOS App at this [GitHub Repo](https://github.com/
 
 # API Architecture
 ![image](https://user-images.githubusercontent.com/37344488/176773221-9d7fce6e-1cb5-4744-895f-4fd72b5c09a1.png)
-The API has 5 layers, each one has its own responsibilities and communicates with at least one other layer.
-Routes: Waits for requests at an specific URL path;
-Controller: Check if the requests came with valid parameters and if its all ok, pass the call to the service layer;
-Service: Processes the data received by controller to give the correct response to the client;
-Repository: Makes connection and queries to our Postgres database when service layer asks for it;
+The API has 5 layers, each one has its own responsibilities and communicates with at least one other layer.<br/>
+Routes: Waits for requests at an specific URL path;<br/>
+Controller: Check if the requests came with valid parameters and if its all ok, pass the call to the service layer;<br/>
+Service: Processes the data received by controller to give the correct response to the client;<br/>
+Repository: Makes connection and queries to our Postgres database when service layer asks for it;<br/>
 Model: Describes our objects, to connect database and code.
