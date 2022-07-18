@@ -6,7 +6,7 @@
 2. Highest Score: As an example we could imagine that who makes more cakes in 3 hours wins (TYPE="highest", GOAL=3 and GOAL_MEASURE="hours");<br/>
 3. Best of (3 or 5): As an example we could imagine that who wins 2 matches of soccer first, wins the challenge (TYPE="bestof", GOAL=3 and GOAL_MEASURE="rounds".<br/>
 
-![FieroERD_sprint1](https://user-images.githubusercontent.com/37344488/179098826-73d37890-3d96-4ae4-9916-11ce49b0b9f1.png)
+![FieroERD_sprint1](https://user-images.githubusercontent.com/37344488/179624210-2c88e7e2-1435-4fcb-bb0f-99217dc38680.png)
 
 ### Sprint 0
 For our first sprint we only have one entity (user) with 3 atributes.
