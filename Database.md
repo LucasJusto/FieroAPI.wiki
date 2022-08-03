@@ -22,5 +22,4 @@ For our first sprint we only have one entity (user) with 3 atributes. This happe
 3. We had to add the column BEGIN_DATE to the table TEAM_USER, to know when the user started its timer and control his score inputs based on this date for challenges of the category ByTime.<br/><br/>
 <p>It is also important to mention that we added an arrow to express the already existent relation between the table QUICK_CHALLENGE and its creator (OWNER_ID) from the USER table.</p>
 
-
-
+![FieroERD_Sprint3](https://user-images.githubusercontent.com/37344488/182688273-1244f38c-ada0-46a9-8e4a-b394e25d395a.png)
