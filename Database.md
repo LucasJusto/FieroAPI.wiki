@@ -25,4 +25,4 @@ For our first sprint we only have one entity (user) with 3 atributes. This happe
 
 <p>It is also important to mention that we added an arrow to express the already existent relation between the table QUICK_CHALLENGE and its creator (OWNER_ID) from the USER table.</p>
 
-![FieroERD_Sprint3](https://user-images.githubusercontent.com/37344488/182925468-db32174a-f389-4c34-a589-ce06a4125408.png)
+![FieroERD_Sprint3](https://user-images.githubusercontent.com/37344488/182930127-21184743-a75c-45e5-b85f-3a415a30a68a.png)
