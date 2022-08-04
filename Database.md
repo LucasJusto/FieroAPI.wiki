@@ -16,10 +16,12 @@ For our first sprint we only have one entity (user) with 3 atributes. This happe
 
 
 ### Sprint 3
-<p>From Sprint 1 to 3, we just had some small adjustments. The team saw some incompleteness and we added 3 columns to overcome it:</p>
+<p>From Sprint 1 to 3, we just made some small adjustments. The team saw some incompleteness and we added 4 columns to overcome it:</p>
 1. We had to add the column ONLINE (bool) to the table QUICK_CHALLENGE, to describe if the challenge is played in online mode where many devices are used, or offline mode where only one device is used for multiple people;<br/>
 2. We had to add the column ALREADY_BEGIN to the table QUICK_CHALLENGE, to know when the challenge still receiving players to participate, or when it already started to receive score inputs;<br/>
-3. We had to add the column BEGIN_DATE to the table TEAM_USER, to know when the user started its timer and control his score inputs based on this date for challenges of the category ByTime.<br/><br/>
+3. We had to add the column MAX_TEAMS to the table QUICK_CHALLENGE, to control the number of teams that can join a challenge;<br/>
+4. We had to add the column BEGIN_DATE to the table TEAM_USER, to know when the user started its timer and control his score inputs based on this date for challenges of the category ByTime.<br/><br/>
+
 <p>It is also important to mention that we added an arrow to express the already existent relation between the table QUICK_CHALLENGE and its creator (OWNER_ID) from the USER table.</p>
 
-![FieroERD_Sprint3](https://user-images.githubusercontent.com/37344488/182688273-1244f38c-ada0-46a9-8e4a-b394e25d395a.png)
+![FieroERD_Sprint3](https://user-images.githubusercontent.com/37344488/182915040-32692f2e-522f-41e0-9305-2626c50fa88a.png)
